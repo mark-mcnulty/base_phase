@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 0.254 0)
+			(at -10.16 0.508 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "PCM1808"
-			(at 0 -1.524 0)
+			(at -10.16 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -63,8 +63,8 @@
 		)
 		(symbol "PCM1808_1_1"
 			(rectangle
-				(start -25.4 -2.54)
-				(end 25.4 -38.1)
+				(start -7.62 -2.54)
+				(end 8.89 -38.1)
 				(stroke
 					(width 0)
 					(type solid)
@@ -74,7 +74,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 -19.05 0)
+				(at -10.16 -24.13 0)
 				(length 2.54)
 				(name "Vref"
 					(effects
@@ -92,7 +92,7 @@
 				)
 			)
 			(pin input line
-				(at -12.7 -40.64 90)
+				(at -2.54 -40.64 90)
 				(length 2.54)
 				(name "AGND"
 					(effects
@@ -110,7 +110,7 @@
 				)
 			)
 			(pin input line
-				(at -12.7 0 270)
+				(at -2.54 0 270)
 				(length 2.54)
 				(name "Vcc"
 					(effects
@@ -128,7 +128,7 @@
 				)
 			)
 			(pin input line
-				(at 12.7 0 270)
+				(at 2.54 0 270)
 				(length 2.54)
 				(name "Vdd"
 					(effects
@@ -146,7 +146,7 @@
 				)
 			)
 			(pin input line
-				(at 12.7 -40.64 90)
+				(at 2.54 -40.64 90)
 				(length 2.54)
 				(name "DGND"
 					(effects
@@ -164,7 +164,7 @@
 				)
 			)
 			(pin input line
-				(at 27.94 -35.56 180)
+				(at 11.43 -30.48 180)
 				(length 2.54)
 				(name "SCKI"
 					(effects
@@ -182,7 +182,7 @@
 				)
 			)
 			(pin input line
-				(at 27.94 -11.43 180)
+				(at 11.43 -27.94 180)
 				(length 2.54)
 				(name "LRCK"
 					(effects
@@ -200,7 +200,7 @@
 				)
 			)
 			(pin input line
-				(at 27.94 -7.62 180)
+				(at 11.43 -25.4 180)
 				(length 2.54)
 				(name "BCK"
 					(effects
@@ -218,7 +218,7 @@
 				)
 			)
 			(pin input line
-				(at 27.94 -15.24 180)
+				(at 11.43 -22.86 180)
 				(length 2.54)
 				(name "DOUT"
 					(effects
@@ -236,7 +236,7 @@
 				)
 			)
 			(pin input line
-				(at 27.94 -30.48 180)
+				(at 11.43 -12.7 180)
 				(length 2.54)
 				(name "MD0"
 					(effects
@@ -254,7 +254,7 @@
 				)
 			)
 			(pin input line
-				(at 27.94 -26.67 180)
+				(at 11.43 -10.16 180)
 				(length 2.54)
 				(name "MD1"
 					(effects
@@ -272,7 +272,7 @@
 				)
 			)
 			(pin input line
-				(at 27.94 -22.86 180)
+				(at 11.43 -7.62 180)
 				(length 2.54)
 				(name "FMT"
 					(effects
@@ -290,7 +290,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 -25.4 0)
+				(at -10.16 -15.24 0)
 				(length 2.54)
 				(name "VinL"
 					(effects
@@ -308,7 +308,7 @@
 				)
 			)
 			(pin input line
-				(at -27.94 -12.7 0)
+				(at -10.16 -12.7 0)
 				(length 2.54)
 				(name "VinR"
 					(effects
