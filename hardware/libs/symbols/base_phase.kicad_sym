@@ -164,7 +164,7 @@
 				)
 			)
 			(pin input line
-				(at 11.43 -30.48 180)
+				(at 11.43 -25.4 180)
 				(length 2.54)
 				(name "SCKI"
 					(effects
@@ -182,7 +182,7 @@
 				)
 			)
 			(pin input line
-				(at 11.43 -27.94 180)
+				(at 11.43 -30.48 180)
 				(length 2.54)
 				(name "LRCK"
 					(effects
@@ -200,7 +200,7 @@
 				)
 			)
 			(pin input line
-				(at 11.43 -25.4 180)
+				(at 11.43 -27.94 180)
 				(length 2.54)
 				(name "BCK"
 					(effects
