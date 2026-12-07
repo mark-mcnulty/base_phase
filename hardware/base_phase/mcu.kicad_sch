@@ -3316,13 +3316,14 @@
 		)
 		(uuid "785696f7-86b0-49a0-a897-7ab7d5821f41")
 	)
-	(text "Series H"
+	(text "Performance\n	Audio and DSP Processing (aim for 96 KHz sampling)\nSeries H\nGPIO, 2x IC2"
 		(exclude_from_sim no)
-		(at 223.012 36.576 0)
+		(at 219.71 26.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
 		(uuid "9adaa253-9821-4ded-bc68-251c53bb4250")
 	)
