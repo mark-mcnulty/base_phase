@@ -3316,6 +3316,16 @@
 		)
 		(uuid "785696f7-86b0-49a0-a897-7ab7d5821f41")
 	)
+	(text "Series H"
+		(exclude_from_sim no)
+		(at 223.012 36.576 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9adaa253-9821-4ded-bc68-251c53bb4250")
+	)
 	(text "DAC"
 		(exclude_from_sim no)
 		(at 29.464 113.284 0)
