@@ -3361,6 +3361,16 @@
 		)
 		(uuid "17eba81f-ab37-4fec-abb4-29fcf5d6d83c")
 	)
+	(text "3Vpp, 2.5V centered"
+		(exclude_from_sim no)
+		(at 81.534 69.342 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3f0ef29c-4fce-448c-86e1-b313910e0cc5")
+	)
 	(text "Output 2.1Vrms = 2.969 Vpp GND centered\n"
 		(exclude_from_sim no)
 		(at 72.644 117.602 0)
@@ -3371,6 +3381,17 @@
 			(justify left)
 		)
 		(uuid "63887c2a-8ee1-4a37-8523-2ebd52607496")
+	)
+	(text "48 mA current consumption"
+		(exclude_from_sim no)
+		(at 149.098 159.512 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "663f4978-e060-4bc0-904b-29537d66b155")
 	)
 	(text "optional external antialiasing filter"
 		(exclude_from_sim no)
