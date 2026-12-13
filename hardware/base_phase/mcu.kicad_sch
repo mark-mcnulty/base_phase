@@ -3004,7 +3004,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
+		(symbol "power:+3.3VA"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -3029,7 +3029,7 @@
 					)
 				)
 			)
-			(property "Value" "+5V"
+			(property "Value" "+3.3VA"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3061,7 +3061,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3083,7 +3083,7 @@
 					)
 				)
 			)
-			(symbol "+5V_0_1"
+			(symbol "+3.3VA_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -3121,7 +3121,146 @@
 					)
 				)
 			)
-			(symbol "+5V_1_1"
+			(symbol "+3.3VA_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5VA"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5VA"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5VA\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5VA_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5VA_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -3384,7 +3523,7 @@
 	)
 	(text "48 mA current consumption"
 		(exclude_from_sim no)
-		(at 149.098 159.512 0)
+		(at 144.018 159.004 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3480,11 +3619,12 @@
 	)
 	(text "NEED TO COME BACK, \nPOWER SUPPLY WILL BE NOISY"
 		(exclude_from_sim no)
-		(at 163.576 164.338 0)
+		(at 144.526 163.322 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
 		(uuid "d04f29bf-f2e0-43b4-b7aa-e87ebc5f1dc1")
 	)
@@ -3511,12 +3651,6 @@
 		(uuid "0dfbfbe2-ef2c-420d-b2d2-43be81169488")
 	)
 	(junction
-		(at 39.37 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "14bb846f-6010-4afa-85fd-637ede12c0d3")
-	)
-	(junction
 		(at 68.58 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3529,7 +3663,7 @@
 		(uuid "37d2b5d8-dafb-4600-820d-0764002c2bbf")
 	)
 	(junction
-		(at 59.69 127)
+		(at 57.15 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4264f863-41f0-41f4-9551-b0b3b2a9b6ba")
@@ -3559,16 +3693,16 @@
 		(uuid "89657b96-52cf-45d9-89fd-453ba7676e90")
 	)
 	(junction
+		(at 39.37 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8bf2e486-86f1-42f9-8fa1-99cb6fe1c200")
+	)
+	(junction
 		(at 59.69 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8d1a52b2-4787-4794-8260-40a38ddb4528")
-	)
-	(junction
-		(at 160.02 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8da9dd4e-e787-4a92-adba-94c7bb2d1822")
 	)
 	(junction
 		(at 93.98 132.08)
@@ -3587,6 +3721,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa578ffa-5af6-4da0-b078-890202110ffe")
+	)
+	(junction
+		(at 160.02 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0c07e76-bf05-4515-a18d-4f1c3365838e")
 	)
 	(junction
 		(at 83.82 152.4)
@@ -3613,6 +3753,16 @@
 	(no_connect
 		(at 92.71 73.66)
 		(uuid "4c8fab48-fd19-44ef-9ab6-f4f07a76b691")
+	)
+	(wire
+		(pts
+			(xy 160.02 177.8) (xy 167.64 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "014ee95d-ce33-4be9-a2b4-8d32ffe5f7a6")
 	)
 	(wire
 		(pts
@@ -3746,7 +3896,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 177.8) (xy 167.64 177.8)
+			(xy 152.4 177.8) (xy 160.02 177.8)
 		)
 		(stroke
 			(width 0)
@@ -3766,6 +3916,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 127) (xy 57.15 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a13906e-2d14-4f1e-953c-1f67d88e74e0")
+	)
+	(wire
+		(pts
 			(xy 69.85 82.55) (xy 85.09 82.55)
 		)
 		(stroke
@@ -3773,36 +3933,6 @@
 			(type default)
 		)
 		(uuid "7dc3675f-cffd-4fde-81ba-9fd250f86c94")
-	)
-	(wire
-		(pts
-			(xy 39.37 31.75) (xy 46.99 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89df310c-bfdd-431d-ab34-cebf1b140f3d")
-	)
-	(wire
-		(pts
-			(xy 59.69 127) (xy 62.23 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ec76132-6ff8-4883-b04f-c112c695a99b")
-	)
-	(wire
-		(pts
-			(xy 59.69 124.46) (xy 59.69 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1a1efb4-f1d8-4017-b49d-fdc25d8c4e38")
 	)
 	(wire
 		(pts
@@ -3896,6 +4026,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 31.75) (xy 46.99 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbde5d5a-79a9-4e1f-9992-c5a40c8fa857")
+	)
+	(wire
+		(pts
 			(xy 57.15 127) (xy 59.69 127)
 		)
 		(stroke
@@ -3903,6 +4043,16 @@
 			(type default)
 		)
 		(uuid "d08a75bf-b4f6-4e98-956c-9db7fbbd868f")
+	)
+	(wire
+		(pts
+			(xy 106.68 58.42) (xy 105.41 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d11d3ca7-03da-4793-93eb-828cb235a032")
 	)
 	(wire
 		(pts
@@ -3943,6 +4093,16 @@
 			(type default)
 		)
 		(uuid "e73b0341-93c5-4019-bf16-0971b0f98561")
+	)
+	(wire
+		(pts
+			(xy 99.06 58.42) (xy 100.33 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edfbb2cb-9411-48c5-8853-c4915bc64c70")
 	)
 	(wire
 		(pts
@@ -4205,84 +4365,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 39.37 31.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0811bb4a-6302-452c-80e7-097919209c48")
-		(property "Reference" "#PWR060"
-			(at 39.37 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 39.37 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 39.37 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 39.37 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 39.37 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "896069c8-d7ff-4139-b8a6-4ea7a5d867d2")
-		)
-		(instances
-			(project "base_phase"
-				(path "/4506346c-e1d4-4e4d-bf95-9738a1a64fd9/3b57cd10-546a-4ecc-9e73-818091add00f"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 96.52 181.61 0)
 		(unit 1)
@@ -4447,8 +4529,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 100.33 58.42 0)
+		(lib_id "power:+5VA")
+		(at 99.06 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4457,9 +4539,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "17456d88-c0f1-477a-997e-a96f7913aad4")
+		(uuid "1c277875-7f6d-401d-95d5-0f72077e01ef")
 		(property "Reference" "#PWR056"
-			(at 100.33 62.23 0)
+			(at 99.06 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4469,8 +4551,8 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 100.33 53.34 0)
+		(property "Value" "+5VA"
+			(at 99.06 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4480,7 +4562,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 58.42 0)
+			(at 99.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4491,7 +4573,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 58.42 0)
+			(at 99.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4501,8 +4583,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 100.33 58.42 0)
+		(property "Description" "Power symbol creates a global label with name \"+5VA\""
+			(at 99.06 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4513,7 +4595,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "694a9e20-3fe9-4d35-919c-33ceb3a379d9")
+			(uuid "da769c30-b486-438c-8739-11d52dbe71c9")
 		)
 		(instances
 			(project "base_phase"
@@ -4603,6 +4685,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3VA")
+		(at 62.23 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27010288-e475-438e-8c82-eae528569228")
+		(property "Reference" "#PWR081"
+			(at 62.23 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 62.23 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 62.23 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28eb294f-ab6a-44b7-887a-c284892038fc")
+		)
+		(instances
+			(project "base_phase"
+				(path "/4506346c-e1d4-4e4d-bf95-9738a1a64fd9/3b57cd10-546a-4ecc-9e73-818091add00f"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized_US")
 		(at 96.52 156.21 0)
 		(unit 1)
@@ -4679,6 +4839,84 @@
 			(project "base_phase"
 				(path "/4506346c-e1d4-4e4d-bf95-9738a1a64fd9/3b57cd10-546a-4ecc-9e73-818091add00f"
 					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 160.02 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "371d8f6c-d162-41d4-a474-170b275b5593")
+		(property "Reference" "#PWR070"
+			(at 160.02 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 160.02 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2989ee53-7f69-4d55-8823-63df20928f92")
+		)
+		(instances
+			(project "base_phase"
+				(path "/4506346c-e1d4-4e4d-bf95-9738a1a64fd9/3b57cd10-546a-4ecc-9e73-818091add00f"
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -5786,7 +6024,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 105.41 58.42 0)
+		(at 106.68 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5797,7 +6035,7 @@
 		(fields_autoplaced yes)
 		(uuid "7c6c9616-032b-44e4-acd3-e9561fed80f3")
 		(property "Reference" "#PWR057"
-			(at 105.41 62.23 0)
+			(at 106.68 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5808,7 +6046,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 105.41 53.34 0)
+			(at 106.68 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5818,7 +6056,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 58.42 0)
+			(at 106.68 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5829,7 +6067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 58.42 0)
+			(at 106.68 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5840,7 +6078,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 105.41 58.42 0)
+			(at 106.68 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6742,7 +6980,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 59.69 124.46 0)
+		(at 54.61 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6753,7 +6991,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba82d609-a3a1-485b-b9ff-e20f56d60334")
 		(property "Reference" "#PWR065"
-			(at 59.69 128.27 0)
+			(at 54.61 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6764,7 +7002,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 59.69 119.38 0)
+			(at 54.61 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6774,7 +7012,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 124.46 0)
+			(at 54.61 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6785,7 +7023,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 124.46 0)
+			(at 54.61 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6796,7 +7034,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 59.69 124.46 0)
+			(at 54.61 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7213,6 +7451,84 @@
 			(project "base_phase"
 				(path "/4506346c-e1d4-4e4d-bf95-9738a1a64fd9/3b57cd10-546a-4ecc-9e73-818091add00f"
 					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5VA")
+		(at 39.37 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dadbd310-1d26-45cd-b1b8-2a3b4d273d62")
+		(property "Reference" "#PWR060"
+			(at 39.37 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5VA"
+			(at 39.37 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5VA\""
+			(at 39.37 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14a018e4-0cc0-4c35-860c-832211c298dc")
+		)
+		(instances
+			(project "base_phase"
+				(path "/4506346c-e1d4-4e4d-bf95-9738a1a64fd9/3b57cd10-546a-4ecc-9e73-818091add00f"
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -7867,84 +8183,6 @@
 			(project "base_phase"
 				(path "/4506346c-e1d4-4e4d-bf95-9738a1a64fd9/3b57cd10-546a-4ecc-9e73-818091add00f"
 					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 160.02 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f8d83d1a-bba5-48d8-8cee-eaadb1007ac4")
-		(property "Reference" "#PWR070"
-			(at 160.02 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 160.02 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 160.02 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c7b79cd-4cf7-499d-8f7f-c6643250138a")
-		)
-		(instances
-			(project "base_phase"
-				(path "/4506346c-e1d4-4e4d-bf95-9738a1a64fd9/3b57cd10-546a-4ecc-9e73-818091add00f"
-					(reference "#PWR070")
 					(unit 1)
 				)
 			)
