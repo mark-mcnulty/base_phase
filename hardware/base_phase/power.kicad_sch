@@ -3321,9 +3321,9 @@
 		)
 		(uuid "58bbf467-bce4-4fb5-b7b4-3c181eaf700a")
 	)
-	(text "10V/16V, X7R, 1206"
+	(text "10V/16V, X7R, 1206\nlarger footprint better\nfor this part"
 		(exclude_from_sim no)
-		(at 96.52 132.08 0)
+		(at 96.52 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3331,6 +3331,17 @@
 			(justify left)
 		)
 		(uuid "6874cece-da06-44af-b49a-0283c77a1c4d")
+	)
+	(text "Shielded "
+		(exclude_from_sim no)
+		(at 71.882 117.602 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6d3ad6c4-20a6-49ec-9288-41ac3402e9b1")
 	)
 	(text "Assumptions:\n1) current wont exceed 0.6A on the 3.3V. RT6200GE can only supply max 0.6A"
 		(exclude_from_sim no)
